@@ -9,7 +9,7 @@ Turn off any tickboxes on files you don't want to be updated for everyone else. 
 
 To submit something to version control you need to write out the Summary and Description. Use summary to tell us what you have changed - e.g. "Player movement system refactored" or "Added bricks to levels". If you've done a lot of stuff and need to update the description, write this as a bulleted list of what stuff you have changed and how.
 
-After this you can press Commit to Master - this will bundle and ready the changes to go on the server. To finalise these changes and push it to the server, press the Push to Origin button:
+After this you can press Commit to (Your branch name here. See [here on how to make a branch](https://github.com/HPetch/DES203-Group-15/wiki/New-features-go-in-new-branches)) - this will bundle and ready the changes to go on the server. To finalise these changes and push it to the server, press the Push to Origin button:
 
 ![image](https://user-images.githubusercontent.com/60263607/152532464-04a70550-49cd-46d5-b950-5e4655afbb6f.png)
 
